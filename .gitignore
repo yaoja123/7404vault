@@ -1,0 +1,21 @@
+# Obsidian
+
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# temp files
+temp/
+temp_img/
+*.py
+
+# PDF past papers (large binaries)
+7404 past paper/
+
+# IDE
+.vscode/
+.idea/
+.claude/
+

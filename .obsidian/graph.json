@@ -1,0 +1,72 @@
+{
+  "collapse-filter": true,
+  "search": "",
+  "showTags": false,
+  "showAttachments": false,
+  "hideUnresolved": false,
+  "showOrphans": true,
+  "collapse-color-groups": false,
+  "colorGroups": [
+    {
+      "query": "path:06-Philosophy-of-AI  ",
+      "color": {
+        "a": 1,
+        "rgb": 14069084
+      }
+    },
+    {
+      "query": "path:01-Search  ",
+      "color": {
+        "a": 1,
+        "rgb": 10050774
+      }
+    },
+    {
+      "query": "path:02-MDP  ",
+      "color": {
+        "a": 1,
+        "rgb": 12575353
+      }
+    },
+    {
+      "query": "path:03-RL  ",
+      "color": {
+        "a": 1,
+        "rgb": 11796250
+      }
+    },
+    {
+      "query": "path:05-ML-Classifiers  ",
+      "color": {
+        "a": 1,
+        "rgb": 6054102
+      }
+    },
+    {
+      "query": "path:04-Linear-Classifiers  ",
+      "color": {
+        "a": 1,
+        "rgb": 7557570
+      }
+    },
+    {
+      "query": "path path:_Past-Papers  ",
+      "color": {
+        "a": 1,
+        "rgb": 14048378
+      }
+    }
+  ],
+  "collapse-display": true,
+  "showArrow": false,
+  "textFadeMultiplier": 0,
+  "nodeSizeMultiplier": 1,
+  "lineSizeMultiplier": 1,
+  "collapse-forces": false,
+  "centerStrength": 0.345182291666667,
+  "repelStrength": 13.1006944444444,
+  "linkStrength": 1,
+  "linkDistance": 180,
+  "scale": 1.2876650737581976,
+  "close": true
+}

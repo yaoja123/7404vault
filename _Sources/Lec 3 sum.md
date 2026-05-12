@@ -298,7 +298,7 @@ Q-learning converges to optimal policy even if you are acting suboptimally.
 **收敛，但是有条件**
 1. You have to explore enough.
 2. Learning rate α eventually becomes small enough.
-3. But α cannot decrease too quickly.
+3. But α cannot decrease too quickly.  
 
 ## Exploration vs Exploitation
 

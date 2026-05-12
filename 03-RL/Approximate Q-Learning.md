@@ -23,12 +23,12 @@ $$Q(s,a) = w_1 f_1(s,a) + w_2 f_2(s,a) + \dots + w_n f_n(s,a) = w^T f(s,a)$$
 - Exact Q-learning：为每个 $(s,a)$ 维护一个条目——对于大型/连续 state space 不可能
 - Approximate Q-learning：学习 **weights（权重）** 在相似的 state 之间共享 → 实现泛化
 
-| | Exact Q-Learning | Approximate Q-Learning |
-|---|---|---|
-| 存储什么 | 每个 (s,a) 一个 Q-value | 一组 weights $w$ |
-| 内存 | $|S| \times |A|$ | $n$（feature 数量） |
-| 泛化能力 | 无 | 相似 state → 相似 Q |
-| 风险 | 表格太大 | Feature 设计可能误导 |
+|      | Exact Q-Learning    | Approximate Q-Learning |        |     |     |                 |
+| ---- | ------------------- | ---------------------- | ------ | --- | --- | --------------- |
+| 存储什么 | 每个 (s,a) 一个 Q-value | 一组 weights $w$         |        |     |     |                 |
+| 内存   | $                   | S                      | \times | A   | $   | $n$（feature 数量） |
+| 泛化能力 | 无                   | 相似 state → 相似 Q        |        |     |     |                 |
+| 风险   | 表格太大                | Feature 设计可能误导         |        |     |     |                 |
 
 ## Key Properties 关键性质
 
